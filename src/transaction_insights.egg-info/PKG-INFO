@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: transaction-insights
+Version: 0.1.0
+Summary: Synthetic card transactions -> insights API (learning project)
+Requires-Python: >=3.12

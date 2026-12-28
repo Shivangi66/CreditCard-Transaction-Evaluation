@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/transaction_insights/__init__.py
+src/transaction_insights/generate.py
+src/transaction_insights.egg-info/PKG-INFO
+src/transaction_insights.egg-info/SOURCES.txt
+src/transaction_insights.egg-info/dependency_links.txt
+src/transaction_insights.egg-info/top_level.txt
+tests/test_generate.py
