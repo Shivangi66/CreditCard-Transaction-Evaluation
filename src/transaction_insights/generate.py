@@ -22,7 +22,7 @@ CATEGORIES: dict[str, tuple[list[str], tuple[float, float]]] = {
     "electronics": (["TechZone", "GadgetHub"], (999, 85000)),
     "utilities": (["PowerGrid", "AquaServe", "NetConnect"], (300, 6000)),
     "fashion": (["StyleKart", "UrbanThread"], (499, 12000)),
-    "healthcare": (["CarePlus","MediQuick", "HealthNest"], (1000,1500))
+    "healthcare": (["CarePlus","MediQuick", "HealthNest"], (100,1500))
 }
 
 CHANNELS = ["online", "pos", "atm"]
